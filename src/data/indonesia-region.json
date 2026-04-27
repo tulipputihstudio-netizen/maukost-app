@@ -1,0 +1,441 @@
+{
+  "provinces": [
+    {
+      "name": "Aceh",
+      "cities": [
+        {
+          "name": "Banda Aceh",
+          "districts": [
+            { "name": "Kuta Alam", "villages": ["Lambaro Skep", "Peunayong", "Keuramat"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sumatera Utara",
+      "cities": [
+        {
+          "name": "Medan",
+          "districts": [
+            { "name": "Medan Baru", "villages": ["Petisah Hulu", "Darat", "Babura"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sumatera Barat",
+      "cities": [
+        {
+          "name": "Padang",
+          "districts": [
+            { "name": "Padang Barat", "villages": ["Belakang Tangsi", "Olo", "Puruih"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Riau",
+      "cities": [
+        {
+          "name": "Pekanbaru",
+          "districts": [
+            { "name": "Marpoyan Damai", "villages": ["Tangkerang Tengah", "Maharatu", "Wonorejo"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kepulauan Riau",
+      "cities": [
+        {
+          "name": "Batam",
+          "districts": [
+            { "name": "Batam Kota", "villages": ["Baloi Permai", "Sukajadi", "Taman Baloi"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jambi",
+      "cities": [
+        {
+          "name": "Kota Jambi",
+          "districts": [
+            { "name": "Jelutung", "villages": ["Payo Lebar", "Cempaka Putih", "Kebun Handil"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sumatera Selatan",
+      "cities": [
+        {
+          "name": "Palembang",
+          "districts": [
+            { "name": "Ilir Barat I", "villages": ["Lorok Pakjo", "Bukit Lama", "26 Ilir"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bengkulu",
+      "cities": [
+        {
+          "name": "Kota Bengkulu",
+          "districts": [
+            { "name": "Ratu Agung", "villages": ["Sawah Lebar", "Nusa Indah", "Kebun Tebeng"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lampung",
+      "cities": [
+        {
+          "name": "Bandar Lampung",
+          "districts": [
+            { "name": "Kedaton", "villages": ["Sidodadi", "Sukarame Baru", "Labuhan Ratu"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kepulauan Bangka Belitung",
+      "cities": [
+        {
+          "name": "Pangkalpinang",
+          "districts": [
+            { "name": "Taman Sari", "villages": ["Batin Tikal", "Opas Indah", "Kejaksaan"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DKI Jakarta",
+      "cities": [
+        {
+          "name": "Jakarta Selatan",
+          "districts": [
+            { "name": "Kebayoran Baru", "villages": ["Gandaria Utara", "Pulo", "Melawai"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jawa Barat",
+      "cities": [
+        {
+          "name": "Bandung",
+          "districts": [
+            { "name": "Coblong", "villages": ["Dago", "Lebak Gede", "Sekeloa"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jawa Tengah",
+      "cities": [
+        {
+          "name": "Semarang",
+          "districts": [
+            { "name": "Banyumanik", "villages": ["Ngesrep", "Pudakpayung", "Srondol Wetan"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DI Yogyakarta",
+      "cities": [
+        {
+          "name": "Kota Yogyakarta",
+          "districts": [
+            { "name": "Gondokusuman", "villages": ["Kotabaru", "Demangan", "Baciro"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jawa Timur",
+      "cities": [
+        {
+          "name": "Malang",
+          "districts": [
+            { "name": "Lowokwaru", "villages": ["Dinoyo", "Tulusrejo", "Ketawanggede"] },
+            { "name": "Dau", "villages": ["Landungsari", "Mulyoagung", "Sumbersekar"] }
+          ]
+        },
+        {
+          "name": "Surabaya",
+          "districts": [
+            { "name": "Sukolilo", "villages": ["Keputih", "Semolowaru", "Klampis Ngasem"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Banten",
+      "cities": [
+        {
+          "name": "Tangerang",
+          "districts": [
+            { "name": "Ciledug", "villages": ["Paninggilan", "Sudimara Jaya", "Parung Serab"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bali",
+      "cities": [
+        {
+          "name": "Denpasar",
+          "districts": [
+            { "name": "Denpasar Selatan", "villages": ["Sanur", "Renon", "Sesetan"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nusa Tenggara Barat",
+      "cities": [
+        {
+          "name": "Mataram",
+          "districts": [
+            { "name": "Mataram", "villages": ["Pagutan", "Cakranegara", "Dasan Agung"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nusa Tenggara Timur",
+      "cities": [
+        {
+          "name": "Kupang",
+          "districts": [
+            { "name": "Oebobo", "villages": ["Oebobo", "Fatululi", "Tuak Daun Merah"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Barat",
+      "cities": [
+        {
+          "name": "Pontianak",
+          "districts": [
+            { "name": "Pontianak Kota", "villages": ["Darat Sekip", "Sungai Bangkong", "Benua Melayu Darat"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Tengah",
+      "cities": [
+        {
+          "name": "Palangka Raya",
+          "districts": [
+            { "name": "Jekan Raya", "villages": ["Menteng", "Bukit Tunggal", "Petuk Katimpun"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Selatan",
+      "cities": [
+        {
+          "name": "Banjarmasin",
+          "districts": [
+            { "name": "Banjarmasin Timur", "villages": ["Kuripan", "Sungai Bilu", "Pemurus Luar"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Timur",
+      "cities": [
+        {
+          "name": "Samarinda",
+          "districts": [
+            { "name": "Samarinda Ulu", "villages": ["Air Putih", "Gunung Kelua", "Sidodadi"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kalimantan Utara",
+      "cities": [
+        {
+          "name": "Tarakan",
+          "districts": [
+            { "name": "Tarakan Barat", "villages": ["Karang Anyar", "Karang Balik", "Karang Harapan"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Utara",
+      "cities": [
+        {
+          "name": "Manado",
+          "districts": [
+            { "name": "Wenang", "villages": ["Wenang Utara", "Wenang Selatan", "Komo Luar"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gorontalo",
+      "cities": [
+        {
+          "name": "Kota Gorontalo",
+          "districts": [
+            { "name": "Kota Selatan", "villages": ["Biawao", "Liluwo", "Limba B"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Tengah",
+      "cities": [
+        {
+          "name": "Palu",
+          "districts": [
+            { "name": "Palu Barat", "villages": ["Lere", "Balaroa", "Siranindi"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Barat",
+      "cities": [
+        {
+          "name": "Mamuju",
+          "districts": [
+            { "name": "Mamuju", "villages": ["Binanga", "Rimuku", "Karema"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Selatan",
+      "cities": [
+        {
+          "name": "Makassar",
+          "districts": [
+            { "name": "Panakkukang", "villages": ["Karampuang", "Panaikang", "Masale"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sulawesi Tenggara",
+      "cities": [
+        {
+          "name": "Kendari",
+          "districts": [
+            { "name": "Kadia", "villages": ["Bende", "Pondambea", "Anawai"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Maluku",
+      "cities": [
+        {
+          "name": "Ambon",
+          "districts": [
+            { "name": "Sirimau", "villages": ["Batu Gajah", "Honipopu", "Uritetu"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Maluku Utara",
+      "cities": [
+        {
+          "name": "Ternate",
+          "districts": [
+            { "name": "Ternate Selatan", "villages": ["Kalumata", "Bastiong", "Mangga Dua"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Barat",
+      "cities": [
+        {
+          "name": "Manokwari",
+          "districts": [
+            { "name": "Manokwari Barat", "villages": ["Wosi", "Sanggeng", "Amban"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Barat Daya",
+      "cities": [
+        {
+          "name": "Sorong",
+          "districts": [
+            { "name": "Sorong Manoi", "villages": ["Klademak", "Klabulu", "Remu Selatan"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua",
+      "cities": [
+        {
+          "name": "Jayapura",
+          "districts": [
+            { "name": "Jayapura Utara", "villages": ["Tanjung Ria", "Imbi", "Bhayangkara"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Tengah",
+      "cities": [
+        {
+          "name": "Nabire",
+          "districts": [
+            { "name": "Nabire", "villages": ["Karang Mulia", "Oyehe", "Kalibobo"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Pegunungan",
+      "cities": [
+        {
+          "name": "Jayawijaya",
+          "districts": [
+            { "name": "Wamena", "villages": ["Wamena Kota", "Sinakma", "Wouma"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Selatan",
+      "cities": [
+        {
+          "name": "Merauke",
+          "districts": [
+            { "name": "Merauke", "villages": ["Samkai", "Karang Indah", "Maro"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Papua Timur",
+      "cities": [
+        {
+          "name": "Sarmi",
+          "districts": [
+            { "name": "Sarmi", "villages": ["Sarmi Kota", "Mararena", "Amsira"] }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
